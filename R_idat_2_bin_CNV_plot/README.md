@@ -126,6 +126,9 @@ Copy ND_IfP_20250912.xlsx from this repo to
 
 /applications/reference_data/reference_annotations/
 
+## Use NanoDiP_allinone_50_MSA.py
+With the Userinterface create ND_IfP_20250912.xlsx_stdSortArray.csv
+
 
 In Rsutdio open:
 
