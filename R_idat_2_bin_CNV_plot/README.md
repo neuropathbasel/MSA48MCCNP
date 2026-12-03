@@ -114,7 +114,7 @@ loaded via a namespace (and not attached):
 
 [69] readr_2.1.5                 png_0.1-8                   memoise_2.0.1               Rcpp_1.0.14 
 
-## Convert Idats of the ND_IfP_20250912 reference set to bin format for use in NanoDiP.
+## For all samples of the ND_IfP_20250912 reference set derive Betavalues for each CpG of the CpG overlap set and save the in bin format for use in NanoDiP.
 
 Download reference idats from GEO and copy them to 
 
