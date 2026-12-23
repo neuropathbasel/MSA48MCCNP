@@ -1,6 +1,6 @@
 # Overview on the data flow:
 
-<img width="1121" height="793" alt="MSA_NanoDipAuswertung_4" src="https://github.com/user-attachments/assets/ba1c6b9d-89a5-475a-b044-989518cb105d" />
+<img width="1121" height="793" alt="MSA_NanoDipAuswertung_5" src="https://github.com/user-attachments/assets/8aa3adec-2ca0-4b1e-8f62-c661d20156ab" />
 
 
 
