@@ -95,3 +95,16 @@ For each entry in Working_MSAsampleetDF.csv the methylation classes  were determ
 Summarize the result in one large Excel Sheet (MSA_MC01_DF_w_IntD_MC.xlsx) by running:
 
 08_Derive_MC_and_MFamily_from_pie_csv.ipynb.
+
+# Plot dependency of PSR to amount of input DNA
+
+run 09_PSR_table_of_dilution_Series_LOD.ipynb
+
+# Combine CNV profiles of all samples and input amounts
+
+run 10_Combine_CNV_plots_for_MSA_Samples_html embedding.ipynb
+
+# Combine output of NanoDiP/ EpiDiP & CrossNN
+
+run 11_CrossNN_NanoDip_in_one_B_LOD_MNG_samples.ipynb
+
