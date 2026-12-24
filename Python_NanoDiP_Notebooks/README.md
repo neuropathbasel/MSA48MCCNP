@@ -1,13 +1,12 @@
 # Simplified Overview on the data flow:
 ## R/SeSaMe & NanoDip/ EpiDiP:
 
-<img width="1121" height="793" alt="MSA_NanoDipAuswertung_7" src="https://github.com/user-attachments/assets/b738536e-0ecd-4e1b-81a0-61c3a368b514" />
-
+<img width="1121" height="793" alt="MSA_NanoDipAuswertung_7" src="https://github.com/user-attachments/assets/a4db6478-a17c-4da8-8dc5-b005f3777e37" />
 
 
 ## NanoDip/ EpiDiP & CrossNN:
 
-<img width="960" height="720" alt="MSA_CrossNN_NanoDiP_Auswertung" src="https://github.com/user-attachments/assets/df8ae249-cde5-4c1f-aeee-7ec893a12352" />
+<img width="960" height="720" alt="MSA_CrossNN_NanoDiP_Auswertung" src="https://github.com/user-attachments/assets/4f2453bb-5ef8-40b3-8412-bf2af9b7beb1" />
 
 
 ## Creation of python environment see; start the NanoDiP MSA server:
