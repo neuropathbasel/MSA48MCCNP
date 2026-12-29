@@ -1,7 +1,8 @@
 # Simplified Overview on the data flow:
 ## R/SeSaMe & NanoDip/ EpiDiP:
 
-<img width="1121" height="793" alt="MSA_NanoDipAuswertung_7" src="https://github.com/user-attachments/assets/a4db6478-a17c-4da8-8dc5-b005f3777e37" />
+<img width="1121" height="793" alt="MSA_NanoDipAuswertung_7 (1)" src="https://github.com/user-attachments/assets/c113bc8c-8bfd-458f-b2a7-79a547a9abab" />
+
 
 
 ## NanoDip/ EpiDiP & CrossNN:
